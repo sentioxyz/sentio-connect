@@ -138,9 +138,27 @@ No API key or `headers` entry is needed: Cline opens the Sentio Connect sign-in 
 
 ### Gemini CLI
 
+Install the extension, which bundles the server entry and a skill describing when to use each tool:
+
+```bash
+gemini extensions install https://github.com/sentioxyz/sentio-connect
+```
+
+Or add the server directly:
+
 ```bash
 gemini mcp add --transport http sentio https://connect.sentio.xyz/v1/mcp
 ```
+
+Gemini CLI opens the sign-in page when it first connects; run `/mcp auth sentio` to sign in again later.
+
+### Antigravity
+
+```bash
+agy plugin install https://github.com/sentioxyz/sentio-connect
+```
+
+The plugin bundles the server entry ([mcp_config.json](mcp_config.json)) and the same skill ([skills/](skills/)); its manifest is [.antigravity-plugin/plugin.json](.antigravity-plugin/plugin.json). To sign in, open **Customizations → Installed** in the Antigravity App and click **Authenticate** next to the server.
 
 ### Other MCP clients
 
@@ -178,4 +196,4 @@ See the [Sentio privacy policy](https://www.sentio.xyz/privacy).
 - Official MCP Registry: `xyz.sentio/connect`
 - Support: open an [issue](../../issues)
 
-This repository holds documentation, the Codex plugin and listing assets for the hosted service; the server itself is operated by Sentio.
+This repository holds documentation, the Codex, Cursor, Gemini CLI and Antigravity plugins and listing assets for the hosted service; the server itself is operated by Sentio.
