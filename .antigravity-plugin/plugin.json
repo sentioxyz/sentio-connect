@@ -7,7 +7,7 @@
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "What is the total USD value of all the wallets I track?",
-    "Show the token balances of vitalik.eth on Ethereum.",
+    "What are the current USD prices of ETH and SUI?",
     "List my DeFi positions on Base and Arbitrum."
   ],
   "author": {
