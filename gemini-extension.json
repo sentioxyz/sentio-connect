@@ -1,0 +1,10 @@
+{
+  "name": "sentio-connect",
+  "version": "0.1.0",
+  "description": "Wallet balances, token prices, portfolio value and DeFi positions from Sentio, via the hosted Sentio Connect MCP server.",
+  "mcpServers": {
+    "sentio": {
+      "httpUrl": "https://connect.sentio.xyz/v1/mcp"
+    }
+  }
+}
