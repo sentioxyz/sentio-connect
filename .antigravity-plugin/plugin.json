@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "sentio-connect",
+  "displayName": "Sentio Connect",
+  "description": "Ask about any public crypto wallet: USD-valued token balances, token prices, portfolio value, DeFi positions and 24h/7d holding history from Sentio.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What is the total USD value of all the wallets I track?",
+    "Show the token balances of vitalik.eth on Ethereum.",
+    "List my DeFi positions on Base and Arbitrum."
+  ],
+  "author": {
+    "name": "Sentio",
+    "url": "https://www.sentio.xyz/"
+  },
+  "homepage": "https://www.sentio.xyz/docs/connect",
+  "repository": "https://github.com/sentioxyz/sentio-connect",
+  "license": "MIT",
+  "keywords": ["sentio", "wallet", "portfolio", "defi", "token-price", "crypto", "ethereum", "base", "arbitrum", "sui"]
+}
