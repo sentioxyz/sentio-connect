@@ -41,19 +41,24 @@ Interactive cards rendered inline by MCP Apps hosts (sample data).
 - "Show the token balances of vitalik.eth on Ethereum."
 - "List my DeFi positions on Base and Arbitrum."
 - "How has my USDC balance on Base changed over the last 7 days?"
-- "Start tracking 0x… on Arbitrum."
+- "What are my Solana liquid staking and LP positions worth?"
+- "Start tracking 0x…."
 
 ## Supported chains
 
 | Chain | ID |
 | --- | --- |
 | Ethereum | `1` |
+| Optimism | `10` |
 | BNB Chain | `56` |
+| Monad | `143` |
 | Base | `8453` |
 | Arbitrum | `42161` |
+| Avalanche | `43114` |
 | Sui | `sui_mainnet` |
+| Solana | `sol_mainnet` |
 
-EVM addresses (`0x…`) and ENS names (`.eth`) are accepted on EVM chains; 64-hex addresses on Sui.
+A wallet is one of three kinds: an EVM address (`0x…`, 40 hex) or ENS name (`.eth`) covers every EVM chain, a 64-hex `0x…` address covers Sui, and a base58 address (case-sensitive) covers Solana.
 
 ## Setup
 
@@ -168,15 +173,15 @@ Point the client at `https://connect.sentio.xyz/v1/mcp` (Streamable HTTP). The s
 
 | Tool | What it does |
 | --- | --- |
-| `get_wallet_balances` | Native and token balances valued in USD, for one wallet on one or more chains, or for every tracked wallet |
-| `get_token_price` | USD spot price by symbol, or by token address and chain |
+| `get_wallet_balances` | Native and token balances valued in USD, for one wallet on one or more chains of its kind, or for every tracked wallet |
+| `get_token_price` | USD spot price by symbol, or by token address and chain (Solana tokens by symbol only) |
 | `get_portfolio_value` | Total USD value across tracked wallets, broken down per address and chain |
 | `list_wallet_addresses` | The wallet addresses you track and their chains |
 | `get_defi_positions` | DeFi positions (lending, staking, LPs, rewards) for one wallet or every tracked wallet |
-| `get_token_balance_history` | 24h / 7d value history of one token holding |
-| `get_defi_position_history` | 24h / 7d history of one DeFi position |
-| `add_wallet_address` | Start tracking a wallet address (write) |
-| `remove_wallet_address` | Stop tracking a wallet address (write, destructive) |
+| `get_token_balance_history` | 24h / 7d value history of one token holding (not yet available for Solana wallets) |
+| `get_defi_position_history` | 24h / 7d history of one DeFi position (not yet available for Solana wallets) |
+| `add_wallet_address` | Start tracking a wallet address on every chain of its kind (write) |
+| `remove_wallet_address` | Stop tracking a wallet address on every chain it covers (write, destructive) |
 
 In hosts that support [MCP Apps](https://modelcontextprotocol.io/extensions/apps), balances and DeFi positions render as interactive cards; click a row to chart its history.
 

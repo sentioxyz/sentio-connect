@@ -17,5 +17,5 @@
   "homepage": "https://www.sentio.xyz/docs/connect",
   "repository": "https://github.com/sentioxyz/sentio-connect",
   "license": "MIT",
-  "keywords": ["sentio", "wallet", "portfolio", "defi", "token-price", "crypto", "ethereum", "base", "arbitrum", "sui"]
+  "keywords": ["sentio", "wallet", "portfolio", "defi", "token-price", "crypto", "ethereum", "base", "arbitrum", "sui", "solana"]
 }

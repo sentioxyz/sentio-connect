@@ -32,7 +32,7 @@ Sentio Connect is a **hosted** remote MCP server. There is nothing to clone, bui
 Read: `get_wallet_balances`, `get_token_price`, `get_portfolio_value`, `list_wallet_addresses`, `get_defi_positions`, `get_token_balance_history`, `get_defi_position_history`.
 Write (only the user's own tracked-address list): `add_wallet_address`, `remove_wallet_address`. Confirm with the user before calling `remove_wallet_address`.
 
-Supported chains: Ethereum `1`, BNB Chain `56`, Base `8453`, Arbitrum `42161`, Sui `sui_mainnet`.
+Supported chains: Ethereum `1`, Optimism `10`, BNB Chain `56`, Monad `143`, Base `8453`, Arbitrum `42161`, Avalanche `43114`, Sui `sui_mainnet`, Solana `sol_mainnet`.
 
 ## Troubleshooting
 

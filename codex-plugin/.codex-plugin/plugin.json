@@ -18,7 +18,9 @@
     "ethereum",
     "base",
     "arbitrum",
-    "bnb"
+    "bnb",
+    "sui",
+    "solana"
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
@@ -26,7 +28,7 @@
     "displayName": "Sentio Connect",
     "developerName": "Sentio",
     "shortDescription": "On-chain wallet & portfolio data",
-    "longDescription": "Ask about the wallets you track: native and token balances valued in USD, token spot prices, total portfolio value across Ethereum, BNB Chain, Base, Arbitrum and Sui, and cross-chain DeFi positions (lending, staking, LPs, rewards). Sign in once with your Sentio Connect account; the plugin only reads data and can add addresses to your own tracked list.",
+    "longDescription": "Ask about the wallets you track: native and token balances valued in USD, token spot prices, total portfolio value across Ethereum, Optimism, BNB Chain, Monad, Base, Arbitrum, Avalanche, Sui and Solana, and cross-chain DeFi positions (lending, staking, LPs, rewards). Sign in once with your Sentio Connect account; the plugin only reads data and can add addresses to your own tracked list.",
     "category": "Data & Analytics",
     "capabilities": [
       "Read",
