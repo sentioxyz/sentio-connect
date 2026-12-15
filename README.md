@@ -178,8 +178,8 @@ Point the client at `https://connect.sentio.xyz/v1/mcp` (Streamable HTTP). The s
 | `get_portfolio_value` | Total USD value across tracked wallets, broken down per address and chain |
 | `list_wallet_addresses` | The wallet addresses you track and their chains |
 | `get_defi_positions` | DeFi positions (lending, staking, LPs, rewards) for one wallet or every tracked wallet |
-| `get_token_balance_history` | 24h / 7d value history of one token holding (not yet available for Solana wallets) |
-| `get_defi_position_history` | 24h / 7d history of one DeFi position (not yet available for Solana wallets) |
+| `get_token_balance_history` | 24h / 7d value history of one token holding |
+| `get_defi_position_history` | 24h / 7d history of one DeFi position |
 | `add_wallet_address` | Start tracking a wallet address on every chain of its kind (write) |
 | `remove_wallet_address` | Stop tracking a wallet address on every chain it covers (write, destructive) |
 
